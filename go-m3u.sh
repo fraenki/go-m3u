@@ -6,19 +6,19 @@
 # =============================================================================
 
 # Debug mode (set to 1 to enable)
-DEBUG=0
+: ${DEBUG:="0"}
 
 # Minimum file size in kilobytes
-MIN_SIZE_KB=200
+: ${MIN_SIZE_KB:="200"}
 
 # File extensions to ignore (space-separated, lowercase)
-IGNORE_EXTENSIONS="7z avi bak bin bmp csv dll dmg docx exe flv gif gz htm html img ini iso jpg jpeg json mkv mov mp4 ods odt ogg pdf php png rar svg tar tgz tiff txt webm wmv xls zip"
+: ${IGNORE_EXTENSIONS:="7z avi bak bin bmp csv dll dmg docx exe flv gif gz htm html img ini iso jpg jpeg json mkv mov mp4 ods odt ogg pdf php png rar svg tar tgz tiff txt webm wmv xls zip"}
 
 # Folder names to ignore (space-separated, lowercase, partial match)
-IGNORE_FOLDERS=".bundle .git cache mnt pkg tmp"
+: ${IGNORE_FOLDERS:=".bundle .git cache mnt pkg tmp"}
 
 # Valid audio MIME patterns from file command (space-separated)
-AUDIO_PATTERNS="Audio MPEG FLAC Vorbis AAC AIFF WAVE PCM Ogg"
+: ${AUDIO_PATTERNS:="Audio MPEG FLAC Vorbis AAC AIFF WAVE PCM Ogg"}
 
 # =============================================================================
 # Functions
